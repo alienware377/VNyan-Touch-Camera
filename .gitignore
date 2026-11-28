@@ -1,0 +1,15 @@
+_unitybuild/Library/
+_unitybuild/Temp/
+_unitybuild/Logs/
+_unitybuild/UserSettings/
+_unitybuild/obj/
+_unitybuild/AssetBundles/
+_unitybuild/Assets/Plugins/
+_unitybuild/Assets/VNyanTemp.prefab*
+_unitybuild/Packages/packages-lock.json
+*.csproj
+*.sln
+*.log
+__pycache__/
+release/
+*.zip
