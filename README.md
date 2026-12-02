@@ -1,5 +1,7 @@
 # Touch Camera for VNyan
 
+![Touch Camera](docs/touch-camera.png)
+
 **Touchscreen gestures for the [VNyan](https://suvidriel.itch.io/vnyan) camera: rotate with one
 finger, pinch to zoom, drag two fingers to pan. No keyboard needed.**
 
