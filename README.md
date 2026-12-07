@@ -54,7 +54,7 @@ every program. The plugin window shows whether they are on and has a button that
 
 ## Install
 
-1. Download **`VNyan-Touch-Camera-v1.0.0.zip`** from
+1. Download **`VNyan-Touch-Camera-v1.1.0.zip`** from
    [Releases](https://github.com/alienware377/VNyan-Touch-Camera/releases) and unzip it.
 2. Close VNyan (it locks its plugin files while it's open).
 3. Double-click **`install.bat`**. It looks for VNyan by itself and asks you to confirm, or asks
@@ -69,7 +69,9 @@ To uninstall, close VNyan and delete that `TouchCamera` folder.
 ## Updates
 
 The plugin looks for a newer release on GitHub at most every 6 hours and shows an **Update**
-button that opens the release page. It never downloads or installs anything by itself.
+badge. Click it, then **Install update**: the zip is downloaded and checked, and the files are copied
+in when VNyan closes (Windows asks for permission once if VNyan is in Program Files). **What's new**
+opens the release page, and `install.bat` still works as before.
 
 ## Troubleshooting
 

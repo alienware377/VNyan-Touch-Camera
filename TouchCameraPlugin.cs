@@ -9,7 +9,7 @@ namespace TouchCamera
     [DefaultExecutionOrder(-500)]
     public partial class TouchCameraPlugin : MonoBehaviour, VNyanInterface.IButtonClickedHandler
     {
-        public const string VERSION = "1.0.0";
+        public const string VERSION = "1.1.0";
         public const string REPO = "alienware377/VNyan-Touch-Camera";
 
         struct Finger { public int id; public Vector2 pos; }
